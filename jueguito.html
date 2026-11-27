@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON DASH</title>
+    <link rel="stylesheet" href="jueguito.css">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <main class="game-container">
+        <header class="header">
+            <div>
+                <span class="subtitle">ARCADE EXPERIENCE</span>
+                <h1>NEON <span>DASH</span></h1>
+            </div>
+            <div class="status">
+                <span class="status-dot"></span>
+                ONLINE
+            </div>
+        </header>
+
+        <section class="stats">
+            <div class="stat">
+                <span>PUNTUACIÓN</span>
+                <strong id="score">0000</strong>
+            </div>
+            <div class="stat">
+                <span>RÉCORD</span>
+                <strong id="best">0000</strong>
+            </div>
+            <div class="stat">
+                <span>NIVEL</span>
+                <strong id="level">01</strong>
+            </div>
+        </section>
+
+        <div class="game-wrapper">
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <div class="game-icon">✦</div>
+                    <span class="subtitle" id="overlaySubtitle">BIENVENIDO AL FUTURO</span>
+                    <h2 id="overlayTitle">NEON DASH</h2>
+                    <p id="overlayText">Esquiva los meteoritos y recoge toda la energía que puedas.</p>
+                    <button id="startBtn">COMENZAR JUEGO <span>→</span></button>
+                    <small>MOVER: W / A / S / D O FLECHAS · DISPARAR: ESPACIO</small>
+                </div>
+            </div>
+
+            <div class="pause-label" id="pauseLabel">PAUSADO</div>
+        </div>
+
+        <div class="controls">
+            <div class="control-info">
+                <span class="key">↑</span>
+                <span class="key">←</span>
+                <span class="key">↓</span>
+                <span class="key">→</span>
+                <span>MOVER NAVE · ESPACIO DISPARA</span>
+            </div>
+
+            <button id="pauseBtn" class="pause-btn">Ⅱ PAUSAR</button>
+        </div>
+
+        <div class="touch-controls" aria-label="Controles táctiles">
+            <div class="direction-pad" aria-label="Movimiento">
+                <button class="touch-control direction-up" data-control="ArrowUp" aria-label="Mover arriba">↑</button>
+                <button class="touch-control direction-left" data-control="ArrowLeft" aria-label="Mover a la izquierda">←</button>
+                <button class="touch-control direction-down" data-control="ArrowDown" aria-label="Mover abajo">↓</button>
+                <button class="touch-control direction-right" data-control="ArrowRight" aria-label="Mover a la derecha">→</button>
+            </div>
+            <button class="touch-control shoot-control" data-control="shoot" aria-label="Disparar">DISPARAR</button>
+        </div>
+
+        <footer>
+            <span>NEON DASH © 2026</span>
+            <span>BUENA SUERTE, PILOTO.</span>
+        </footer>
+    </main>
+
+    <script src="jueguito.js"></script>
+</body>
+</html>
